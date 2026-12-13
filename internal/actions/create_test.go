@@ -50,7 +50,7 @@ func TestCreateProjectFolders_AlreadyExists(t *testing.T) {
 	require.NoError(t, err)
 
 	// Create a folder that will conflict.
-	err = os.MkdirAll("assets", 0755)
+	err = os.MkdirAll("assets", 0o755)
 	require.NoError(t, err)
 
 	// Create a minimal injector.
